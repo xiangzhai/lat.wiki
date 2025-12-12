@@ -123,3 +123,7 @@ fffe0e8000-fffe0ec000 r-xp 00000000 00:00 0                              [vdso]
 debug find ld so 0x5508017c15 reg = 11
 
 ```
+
+References:
+
+*  https://github.com/ASUKA39/glibc-ld-so/blob/main/README.md
